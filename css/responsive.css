@@ -1,0 +1,346 @@
+:root {
+    --primary: #000;
+    --secondary: #16A34A;
+    --text: #0B0F0D;
+    --round: #EAF5EE;
+    --bg-color: #F6FAF7;
+    --white: #fff;
+}
+
+.drop-down {
+    display: none;
+}
+
+@media (max-width:1024px) {
+
+    .navbar {
+        display: none !important;
+    }
+
+    .space1 {
+        padding: 0px !important;
+    }
+
+    .space2 {
+        padding: 20px 35px !important;
+        width: 100%;
+        display: block !important;
+    }
+
+    .nav2 {
+        display: flex !important;
+        justify-content: space-between;
+    }
+
+
+    /* responsive  */
+
+    .container {
+        width: 100% !important;
+    }
+
+    .hero-img,
+    .hero-text,
+    .four-text,
+    .four-img {
+        width: 50%;
+    }
+
+    .four {
+        gap: 30px
+    }
+
+    .hero-img img,
+    .four-img img {
+        width: 100%;
+    }
+
+    .hero-text h2,
+    .four-text h2,
+    .content h2 {
+        font-size: 48px !important;
+    }
+
+    .btn2 i {
+        margin-left: 8px;
+        font-size: 13px;
+    }
+
+    .btn button,
+    .btn2 {
+        font-size: 15px;
+        padding: 15px 22px;
+    }
+
+    .hero-text ul {
+        flex-direction: column;
+        font-size: 16px;
+        gap: 20px !important;
+        align-items: start !important;
+    }
+
+    .srv-sec {
+        flex-wrap: wrap;
+        justify-content: start !important;
+    }
+
+    .srv1:nth-child(3) i,
+    .srv1:nth-child(4) i,
+    .srv1:nth-child(1) i {
+        margin-top: 35px !important;
+    }
+
+    .work-sec {
+        flex-wrap: wrap;
+        gap: 30px !important;
+    }
+
+    .work1 {
+        width: 40%;
+    }
+
+    .footer1 p,
+    .footer1 li,
+    .footer1 a {
+        font-size: 15px !important;
+        line-height: 32px !important;
+    }
+
+}
+
+@media (max-width:768px) {
+
+    .drop-down {
+        top: -69px !important;
+    }
+
+    .hero,
+    .four {
+        flex-direction: column;
+    }
+
+    .hero-img,
+    .hero-text,
+    .four-text,
+    .four-img {
+        width: 100% !important;
+    }
+
+    .hero-text ul {
+        font-size: 20px !important;
+        margin-bottom: 30px;
+    }
+
+    .srv1 {
+        width: 48% !important;
+    }
+
+    .srv1:nth-child(2) i {
+        margin-top: 32px;
+    }
+
+    .work1 {
+        width: 47% !important;
+    }
+
+    .footer-sec {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .footer1 {
+        width: 45% !important;
+        margin-top: 30px;
+    }
+
+    .footer1 p,
+    .footer1 li,
+    .footer1 a {
+        font-size: 18px !important;
+        line-height: 40px !important;
+    }
+
+}
+
+@media (max-width:425px) {
+
+    .space1 {
+        padding: 0px !important;
+    }
+
+    .container {
+        padding: 20px 25px;
+    }
+
+    .drop-down {
+        top: -52px !important;
+        padding: 25px !important;
+    }
+
+    .nav2 i,
+    .drop-2 i {
+        font-size: 25px !important;
+    }
+
+    .logo2 {
+        width: 28%;
+    }
+
+    .logo2 img {
+        width: 100%;
+    }
+
+    .drop-2 ul li a {
+        font-size: 17px;
+    }
+
+    .btn3 {
+        font-size: 14px;
+        padding: 13px 23px;
+        margin-top: 26px;
+    }
+
+    .hero-text h2,
+    .four-text h2,
+    .content h2 {
+        font-size: 44px !important;
+    }
+
+    .btn2 {
+        font-size: 15px !important;
+    }
+
+    .btn2 i {
+        font-size: 14px !important;
+    }
+
+    .hero-text h2,
+    .four-text h2,
+    .content h2 {
+        font-size: 40px !important;
+    }
+
+    .srv1,
+    .work1,
+    .footer1 {
+        width: 100% !important;
+    }
+
+    .footer1 h3 {
+        font-size: 25px !important;
+    }
+}
+
+@media (max-width:375px) {
+
+    .space1 {
+        padding: 0px !important;
+    }
+
+    .container {
+        padding: 15px 25px;
+    }
+
+    .drop-down {
+        top: -46px !important;
+    }
+
+    .hero-text ul {
+        font-size: 15px !important;
+    }
+
+    .nav2 i,
+    .drop-2 i {
+        font-size: 20px !important;
+    }
+
+    .drop-2 ul li a {
+        font-size: 16px !important;
+    }
+
+    .btn3 {
+        padding: 12px 23px;
+        font-size: 15px !important;
+        margin-top: 15px !important;
+    }
+
+    .hero-text h2,
+    .four-text h2,
+    .content h2 {
+        font-size: 30px !important;
+        line-height: 45px !important;
+    }
+}
+
+@media (max-width:320px) {
+
+    .drop-down {
+        padding: 15px !important;
+        top: -42px !important;
+    }
+
+    .drop-2 ul li a {
+        font-size: 17px !important;
+    }
+
+    .btn3 {
+        margin-top: 20px !important;
+        font-size: 13px !important;
+        padding: 10px 24px !important;
+    }
+
+    .hero-text h2,
+    .four-text h2,
+    .content h2 {
+        font-size: 29px !important;
+    }
+
+    .hero-text h4,
+    .four-text h4 {
+        font-size: 12px !important;
+    }
+
+    .hero-text p,
+    .content p,
+    .four-text p {
+        font-size: 18px !important;
+    }
+
+    .btn2 i,
+    .btn2 {
+        font-size: 14px !important;
+    }
+
+    .hero-text ul {
+        font-size: 15px !important;
+    }
+
+    .four-text ul li {
+        font-size: 15px;
+    }
+
+    .footer1 p,
+    .footer1 li,
+    .footer1 a {
+        font-size: 16px !important;
+        line-height: 36px !important;
+    }
+
+    .footer h3 {
+        font-size: 22px !important;
+    }
+
+    .nav2 i,
+    .drop-2 i {
+        font-size: 22px !important;
+    }
+
+    .logo2 {
+        width: 35% !important;
+    }
+
+    .space1 {
+        padding: 0px !important;
+    }
+
+}
